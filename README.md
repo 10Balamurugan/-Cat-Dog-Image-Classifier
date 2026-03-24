@@ -230,16 +230,11 @@ pip install -r requirements.txt
 
 ## 🙋‍♂️ Author
 
-**Your Name**
-- 📧 Email: youremail@example.com
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 GitHub: [github.com/yourusername](https://github.com/yourusername)
+**Balamurugan**
+- 📧 Email: balamuruga1127@gmail.com
+- 💼 LinkedIn: linkedin.com/in/10balamurugan
+- 🐙 GitHub: github.com/10Balamurugan
 
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
